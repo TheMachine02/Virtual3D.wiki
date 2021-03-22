@@ -1,6 +1,6 @@
 # Decimal system
 
-As we don't have float, all math are done in integer. There is different interpreation of these integer values through the library. For matrix and vector, the range [-1.0,1.0] in float is represent by the range [-64,64]. That mean that 64*64=64 or 32*32=16. For model conversion however, the scaling from a blender model is 1.0=256. This is mainly because blender model are usually smaller (and it is more practical to work with a smaller model by the way). Matrix are row major.
+As we don't have float, all math are done in integer. There is different interpreation of these integer values through the library. For matrix and vector, the range [-1.0,1.0] in float is represent by the range [-64,64]. That mean that 64x64=64 or 32x32=16. For model conversion however, the scaling from a blender model is 1.0=256. This is mainly because blender model are usually smaller (and it is more practical to work with a smaller model by the way). Matrix are row major.
 
 # Model matrix and animation matrix
 
